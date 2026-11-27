@@ -1,0 +1,10 @@
+{
+  "name": "PetroGuard AI — Petroleum Safety & Hazard Intelligence",
+  "description": "Agentic AI-based smart petroleum safety monitoring and hazard intelligence prototype with multi-agent computer vision, sensor telemetry, verification, risk prioritization, SQLite audit memory, and human-in-the-loop review.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
